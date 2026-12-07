@@ -352,6 +352,16 @@ If you've just changed these permissions, try completely closing and reopening t
 
 Follow the macOS Input Monitoring reset instructions at the top of this guide: remove the old permission entry, relaunch the app, and grant permission again.
 
+### Q. How can I reduce CPU usage on macOS?
+
+Quit Tuktakpotato completely, then run this command in Terminal. It requests a 30 FPS limit for this session, which can reduce CPU usage.
+
+```sh
+open -a "/Applications/Tuktakpotato Desktop Pet.app" --args --max-fps 30
+```
+
+If the animation feels less smooth, quit the app and reopen it from Applications to return to the default frame rate.
+
 ### Q. I'm trying to pet Tuktakpotato, but the menu keeps opening!
 
 A quick right-click opens the menu.
